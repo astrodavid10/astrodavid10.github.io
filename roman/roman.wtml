@@ -51,7 +51,7 @@
       </ul>
     ]]></Description>
     <ForegroundImageSet>
-        <ImageSet BandPass="Visible" BaseDegreesPerTile="0.9900070248223353" BaseTileLevel="0" BottomsUp="False" CenterX="52.649639233643" CenterY="-52.591613478243" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Abell 3128" Projection="Tan" QuadTreeMap="" Rotation="-75.47796714578351" Sparse="True" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/cosmicds-data/abell3128/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <ImageSet BandPass="Visible" BaseDegreesPerTile="0.989974713" BaseTileLevel="0" BottomsUp="False" CenterX="52.6496478" CenterY="-52.5916102" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Abell 3128" Projection="Tan" QuadTreeMap="" Rotation="-75.478163" Sparse="True" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/cosmicds-data/abell3128/{1}/{3}/{3}_{2}.png" WidthFactor="2">
         <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/abell3128/thumb.jpg</ThumbnailUrl>
         <Credits>NASA, Caltech/IPAC, STScI; Image Processing: Robert L. Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)</Credits>
         <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PR7VW15VN734N59F9GHHET</CreditsUrl>
@@ -76,11 +76,11 @@
     <ForegroundImageSet>
       <ImageSet
         BandPass="IR"
-        BaseDegreesPerTile="0.9900070248223353"
+        BaseDegreesPerTile="0.989974713"
         BaseTileLevel="0"
         BottomsUp="False"
-        CenterX="52.649639233643"
-        CenterY="-52.591613478243"
+        CenterX="52.6496478"
+        CenterY="-52.5916102"
         DataSetType="Sky"
         ElevationModel="False"
         FileType=".png"
@@ -88,7 +88,7 @@
         Name="Galaxy Cluster A3128 (grism spectra)"
         Projection="Tan"
         QuadTreeMap=""
-        Rotation="-75.47796714578351"
+        Rotation="-75.478163"
         Sparse="True"
         StockSet="False"
         TileLevels="7"
@@ -149,11 +149,11 @@
     ]]></Description>
     <ForegroundImageSet>
       <ImageSet BandPass="Visible"
-        BaseDegreesPerTile="2.0024291911790444"
+        BaseDegreesPerTile="2.002209197"
         BaseTileLevel="0"
         BottomsUp="False"
-        CenterX="159.55517998702"
-        CenterY="-58.576416003477"
+        CenterX="159.5551625"
+        CenterY="-58.5764168"
         DataSetType="Sky"
         ElevationModel="False"
         FileType=".png"
@@ -161,7 +161,7 @@
         Name="Gum 31 in the Carina Nebula"
         Projection="Tan"
         QuadTreeMap=""
-        Rotation="79.71775960115177"
+        Rotation="79.718233"
         Sparse="True"
         StockSet="False"
         TileLevels="8"
@@ -191,11 +191,11 @@
     <ForegroundImageSet>
       <ImageSet
         BandPass="IR"
-        BaseDegreesPerTile="2.0024291911790444"
+        BaseDegreesPerTile="2.002209197"
         BaseTileLevel="0"
         BottomsUp="False"
-        CenterX="159.55517998702"
-        CenterY="-58.576416003477"
+        CenterX="159.5551625"
+        CenterY="-58.5764168"
         DataSetType="Sky"
         ElevationModel="False"
         FileType=".png"
@@ -203,7 +203,7 @@
         Name="Carina Nebula (extra contrast)"
         Projection="Tan"
         QuadTreeMap=""
-        Rotation="79.71775960115177"
+        Rotation="79.718233"
         Sparse="True"
         StockSet="False"
         TileLevels="8"
@@ -268,11 +268,11 @@
       </ul>
     ]]></Description>
     <ImageSet BandPass="Visible"
-      BaseDegreesPerTile="2.0024911248169066"
+      BaseDegreesPerTile="2.002280104"
       BaseTileLevel="0"
       BottomsUp="False"
-      CenterX="80.33782381596"
-      CenterY="-69.506665244502"
+      CenterX="80.3378318"
+      CenterY="-69.5066525"
       DataSetType="Sky"
       ElevationModel="False"
       FileType=".png"
@@ -282,7 +282,7 @@
       OffsetY="-1.527779483655477e-05"
       Projection="Tan"
       QuadTreeMap=""
-      Rotation="82.14281753744582"
+      Rotation="82.142605"
       Sparse="True"
       StockSet="False"
       TileLevels="8"
@@ -340,11 +340,11 @@
     ]]></Description>
     <ForegroundImageSet>
       <ImageSet BandPass="Visible"
-        BaseDegreesPerTile="2.0022197167034412"
+        BaseDegreesPerTile="2.00199649"
         BaseTileLevel="0"
         BottomsUp="False"
-        CenterX="83.854711767127"
-        CenterY="-5.4165547980258"
+        CenterX="83.8547018"
+        CenterY="-5.4165506"
         DataSetType="Sky"
         ElevationModel="False"
         FileType=".png"
@@ -352,7 +352,7 @@
         Name="Great Orion Nebula"
         Projection="Tan"
         QuadTreeMap=""
-        Rotation="29.888635518427844"
+        Rotation="29.890431"
         Sparse="True"
         StockSet="False"
         TileLevels="8"
@@ -382,11 +382,11 @@
     <ForegroundImageSet>
       <ImageSet
         BandPass="IR"
-        BaseDegreesPerTile="2.0022197167034412"
+        BaseDegreesPerTile="2.00199649"
         BaseTileLevel="0"
         BottomsUp="False"
-        CenterX="83.854711767127"
-        CenterY="-5.4165547980258"
+        CenterX="83.8547018"
+        CenterY="-5.4165506"
         DataSetType="Sky"
         ElevationModel="False"
         FileType=".png"
@@ -394,7 +394,7 @@
         Name="Great Orion Nebula (extra contrast)"
         Projection="Tan"
         QuadTreeMap=""
-        Rotation="29.888635518427844"
+        Rotation="29.890431"
         Sparse="True"
         StockSet="False"
         TileLevels="8"
@@ -453,11 +453,11 @@
       </ul>
     ]]>    </Description>
     <ImageSet BandPass="Visible"
-      BaseDegreesPerTile="1.001244654315546"
+      BaseDegreesPerTile="1.00122095"
       BaseTileLevel="0"
       BottomsUp="False"
-      CenterX="50.681674558976"
-      CenterY="-37.247199598191"
+      CenterX="50.6816781"
+      CenterY="-37.2471995"
       DataSetType="Sky"
       ElevationModel="False"
       FileType=".png"
@@ -466,7 +466,7 @@
       OffsetX="1.5277780980156647e-05"
       Projection="Tan"
       QuadTreeMap=""
-      Rotation="-57.02596112803168"
+      Rotation="-57.026069"
       Sparse="True"
       StockSet="False"
       TileLevels="7"
@@ -495,11 +495,11 @@
     <ForegroundImageSet>
       <ImageSet
         BandPass="IR"
-        BaseDegreesPerTile="1.001244654315546"
+        BaseDegreesPerTile="1.00122095"
         BaseTileLevel="0"
         BottomsUp="False"
-        CenterX="50.681674558976"
-        CenterY="-37.247199598191"
+        CenterX="50.6816781"
+        CenterY="-37.2471995"
         DataSetType="Sky"
         ElevationModel="False"
         FileType=".png"
@@ -508,7 +508,7 @@
         OffsetX="1.5277780980156647e-05"
         Projection="Tan"
         QuadTreeMap=""
-        Rotation="-57.02596112803168"
+        Rotation="-57.026069"
         Sparse="True"
         StockSet="False"
         TileLevels="7"
@@ -563,7 +563,7 @@
         </li>
       </ul> 
     ]]></Description>
-    <ImageSet BandPass="Visible" BaseDegreesPerTile="4.004977777778363" BaseTileLevel="0" BottomsUp="False" CenterX="269.012781144" CenterY="-28.4497401326" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Milky Way Galactic Center" OffsetX="-1.31589027777797" OffsetY="-1.280048611111298" Projection="Tan" QuadTreeMap="" Rotation="119.56351499999981" Sparse="True" StockSet="False" TileLevels="9" Url="https://data1.wwtassets.org/cosmicds-data/galacticcenter/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+    <ImageSet BandPass="Visible" BaseDegreesPerTile="4.00334813" BaseTileLevel="0" BottomsUp="False" CenterX="269.0136034" CenterY="-28.4495139" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Milky Way Galactic Center" OffsetX="-1.31589027777797" OffsetY="-1.280048611111298" Projection="Tan" QuadTreeMap="" Rotation="119.563057" Sparse="True" StockSet="False" TileLevels="9" Url="https://data1.wwtassets.org/cosmicds-data/galacticcenter/{1}/{3}/{3}_{2}.png" WidthFactor="2">
         <Description>{"shape": [107819, 97501, 3]}</Description>
         <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/galacticcenter/thumb.jpg</ThumbnailUrl>
         <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert L. Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
