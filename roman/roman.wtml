@@ -1,0 +1,573 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Folder
+    Browseable="True"
+    Group="Explorer"
+    Name="Roman"
+    Searchable="True"
+    Thumbnail="https://data1.wwtassets.org/cosmicds-data/gum31/thumb.jpg"
+    Type="Sky"
+>
+  <Place Angle="0"
+    AngularSize="0"
+    Constellation="HOR"
+    DataSetType="Sky"
+    Dec="-52.58177822625612"
+    Magnitude="0"
+    Name="Galaxy Cluster A3128"
+    Opacity="100"
+    RA="3.5097100817378006"
+    Rotation="-1.308999999999998"
+    Thumbnail="https://data1.wwtassets.org/cosmicds-data/abell3128/thumb.jpg"
+    ZoomLevel="4.099231968202631">
+    <Description><![CDATA[
+      <p>
+        Abell 3128 is a "nearby" cluster of hundreds of galaxies, bound together by gravity, about 800 million light years away. This image is a treasure trove of galaxies of all kinds. Pan around and zoom way in to see gorgeous spiral galaxies, unusual double-ringed lenticular galaxies, merging galaxies, and a gravitationally lensed galaxy. 
+      </p>
+      <p>
+        Some of the galaxies in this image look noticeably more yellow than the rest. They are not part of Abell 3128. They belong to a second cluster, much farther away, known not-so-poetically as "ACT-CL J0330-5227." Its galaxies look yellower because the universe is expanding: the farther away a galaxy is, the faster it is moving away from us, and the more its light is Doppler shifted toward redder colors. 
+      </p>
+      <p>
+        The gravitationally lensed galaxy is farther away still. Its light is bent and magnified by the gravity of the distant yellow cluster on its way to us.
+      </p>
+      <p>
+        Note that the galaxies are displayed in "false color" because our eyes cannot detect the infrared light that Roman uses.
+      </p>
+      <p>
+        This false color image is created from multiple filters on the Roman Space Telescope.
+      </p>
+      <ul>
+        <li>
+          Blue = F062
+        </li>
+        <li>
+          Green = F106
+        </li>
+        <li>
+          Red = F158+F213
+        </li>
+        <li>
+          Luminosity = F146
+        </li>
+      </ul>
+    ]]></Description>
+    <ForegroundImageSet>
+        <ImageSet BandPass="Visible" BaseDegreesPerTile="0.9900070248223353" BaseTileLevel="0" BottomsUp="False" CenterX="52.649639233643" CenterY="-52.591613478243" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Abell 3128" Projection="Tan" QuadTreeMap="" Rotation="-75.47796714578351" Sparse="True" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/cosmicds-data/abell3128/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/abell3128/thumb.jpg</ThumbnailUrl>
+        <Credits>NASA, Caltech/IPAC, STScI; Image Processing: Robert L. Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PR7VW15VN734N59F9GHHET</CreditsUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place
+    Angle="0"
+    AngularSize="0"
+    Constellation="HOR"
+    DataSetType="Sky"
+    Dec="-52.591613478243005"
+    Magnitude="0"
+    Name="Galaxy Cluster A3128 (grism spectra)"
+    Opacity="100"
+    RA="3.5099759489095335"
+    Rotation="0"
+    Thumbnail="https://data1.wwtassets.org/cosmicds-data/abell3128grism/thumb.jpg"
+    ZoomLevel="6.471542502348151"
+  >
+    <Description>This version includes data from Roman's grism (G150), which spreads the light of each object into a short spectrum. This deep-field image from NASA’s Nancy Grace Roman Space Telescope centers on Abell 3128, a galaxy cluster with a few hundred members located about 800 million light-years away. It’s the only one of Roman’s first images that includes detailed wavelength patterns called spectra, which encode a wealth of information about cosmic objects such as their distance and composition. A handful of foreground stars in our own galaxy, easily visible by their pointy diffraction spikes, photobomb hundreds of thousands of galaxies strewn throughout the background. The spiky star patterns appear because of the way bright light sources interact with the telescope’s primary mirror and struts that support the secondary mirror. The wide variety of galaxies represented, some of which can be seen interacting with each other, showcases how Roman will study galaxy demographics. The image captures a small section of the cosmic web, which Roman will image a much larger portion of as part of its upcoming High-Latitude Wide-Area Survey to probe dark matter and dark energy. Displaying the future survey at full resolution would require more than half a million 4K televisions — enough to cover 45 city blocks.</Description>
+    <ForegroundImageSet>
+      <ImageSet
+        BandPass="IR"
+        BaseDegreesPerTile="0.9900070248223353"
+        BaseTileLevel="0"
+        BottomsUp="False"
+        CenterX="52.649639233643"
+        CenterY="-52.591613478243"
+        DataSetType="Sky"
+        ElevationModel="False"
+        FileType=".png"
+        Generic="False"
+        Name="Galaxy Cluster A3128 (grism spectra)"
+        Projection="Tan"
+        QuadTreeMap=""
+        Rotation="-75.47796714578351"
+        Sparse="True"
+        StockSet="False"
+        TileLevels="7"
+        Url="https://data1.wwtassets.org/cosmicds-data/abell3128grism/{1}/{3}/{3}_{2}.png"
+        WidthFactor="2"
+        Xcxstatus="skip"
+      >
+        <Credits>NASA, Caltech/IPAC, STScI; Image Processing: Robert L. Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PR7VW15VN734N59F9GHHET</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/abell3128grism/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0"
+    AngularSize="0"
+    Constellation="CAR"
+    DataSetType="Sky"
+    Dec="-58.582559643596305"
+    Magnitude="0"
+    Name="Carina Nebula"
+    Opacity="100"
+    RA="10.637580381464325"
+    Rotation="1.3940000000000006"
+    Thumbnail="https://data1.wwtassets.org/cosmicds-data/gum31/thumb.jpg"
+    ZoomLevel="6.277268865943899">
+    <Description><![CDATA[
+      <p>
+        The Carina Nebula is lit up by stars that recently formed within it, and darkened by dust clouds still busy forming new ones.
+        In this false color image, stars appear as points of light, and the colors filling the rest of the image are glowing gas and starlight scattered by dust.
+        New stars form in cold, dense gas, where gravity can overcome gas pressure. That gas is mixed with dust, which blocks blue light more than red, so star-forming regions look reddish, or completely dark where they are really dense.
+      </p>
+      <p>
+        The bright blue nebula in the center, ringed by a darker, redder color, is the "Gabriela Mistral Nebula," named for its resemblance to the profile of the Chilean poet and Nobel laureate.
+        Its hot hydrogen gas glows because of intense radiation from the young stars of the open cluster NGC 3324 within it. That radiation has also carved out a bubble in the surrounding gas, and material swept up around the bubble's rim appears to be collapsing to form a new generation of stars.
+      </p>
+      <p>
+        Towards the edge of the image is another young open cluster, the "Little Jewel Box" (NGC 3293): a small group of bright whitish-blue stars with a single orange-red one.
+        That star is V361 Carinae, a red supergiant. As the cluster's most massive star, it burned through the hydrogen in its core fastest, then swelled and cooled, turning red and making it stand out.
+      </p>
+      <p>
+        The Roman Space Telescope reveals the complex structure of this region in incredible detail, and will enable astronomers to study how clusters of stars evolve and shape their surroundings.
+      </p>
+      <p>
+        This false color image is created from multiple filters on the Roman Space Telescope.
+      </p>
+        <ul>
+          <li>
+            Blue = F062 + F087
+          </li>
+          <li>
+            Green = F106 + F129
+          </li>
+          <li>
+            Red = F158 + F184 + F213
+          </li>
+        </ul>
+      </p>
+    ]]></Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible"
+        BaseDegreesPerTile="2.0024291911790444"
+        BaseTileLevel="0"
+        BottomsUp="False"
+        CenterX="159.55517998702"
+        CenterY="-58.576416003477"
+        DataSetType="Sky"
+        ElevationModel="False"
+        FileType=".png"
+        Generic="False"
+        Name="Gum 31 in the Carina Nebula"
+        Projection="Tan"
+        QuadTreeMap=""
+        Rotation="79.71775960115177"
+        Sparse="True"
+        StockSet="False"
+        TileLevels="8"
+        Url="https://data1.wwtassets.org/cosmicds-data/gum31/{1}/{3}/{3}_{2}.png"
+        WidthFactor="2">
+         <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/gum31/thumb.jpg</ThumbnailUrl>
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert L. Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PNH1R695ME1QFH6XFKF164</CreditsUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place
+    Angle="0"
+    AngularSize="0"
+    Constellation="CAR"
+    DataSetType="Sky"
+    Dec="-58.57641600347699"
+    Magnitude="0"
+    Name="Carina Nebula (extra contrast)"
+    Opacity="100"
+    RA="10.637011999134668"
+    Rotation="0"
+    Thumbnail="https://data1.wwtassets.org/cosmicds-data/gum31contrast/thumb.jpg"
+    ZoomLevel="8.852939403797084"
+  >
+    <Description>This version has extra contrast to bring out fainter structure. This billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope captures a star-studded section of the Carina Nebula Complex. While it would have taken previous telescopes over a month to cover such a large swath in similar resolution, Roman assembled this mini mosaic in just 9 hours. The observatory’s infrared vision helps astronomers peer through dust that blocks optical telescopes, revealing more of the nebula’s structure. Near the center of the image, massive stars blasting high-energy radiation have sculpted a bubble, called Gum 31. Scattered all around it throughout the mosaic, millions of colorful stars with splintery diffraction spikes speckle the nebula’s billowing clouds of dust and gas. In the coming years, Roman will view the entire nebula as well as its surroundings, including a 10,000 light-year-long swath of the spiral arm it resides in, as part of the mission’s Galactic Plane Survey.</Description>
+    <ForegroundImageSet>
+      <ImageSet
+        BandPass="IR"
+        BaseDegreesPerTile="2.0024291911790444"
+        BaseTileLevel="0"
+        BottomsUp="False"
+        CenterX="159.55517998702"
+        CenterY="-58.576416003477"
+        DataSetType="Sky"
+        ElevationModel="False"
+        FileType=".png"
+        Generic="False"
+        Name="Carina Nebula (extra contrast)"
+        Projection="Tan"
+        QuadTreeMap=""
+        Rotation="79.71775960115177"
+        Sparse="True"
+        StockSet="False"
+        TileLevels="8"
+        Url="https://data1.wwtassets.org/cosmicds-data/gum31contrast/{1}/{3}/{3}_{2}.png"
+        WidthFactor="2"
+        Xcxstatus="skip"
+      >
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert L. Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PNH1R695ME1QFH6XFKF164</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/gum31contrast/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Name="Large Magellanic Cloud"
+    DataSetType="Sky"
+    RA="5.3553593352970275"
+    Dec="-69.50218219267946"
+    Constellation="DOR"
+    Classification="Galaxy"
+    Magnitude="0"
+    Distance="0"
+    AngularSize="0"
+    ZoomLevel="7.2783928147947545"
+    Rotation="1.4277267000000033"
+    Angle="0"
+    Opacity="100"
+    Target="Undefined"
+    ViewTarget="0, 0, 0"
+    TargetReferenceFrame="" Thumbnail="https://data1.wwtassets.org/cosmicds-data/lmcbar/thumb.jpg">
+    <Description><![CDATA[
+      <p>
+        The Large Magellanic Cloud (LMC) is a small galaxy orbiting the Milky Way.
+        It is about 160,000 light-years away, and about 30,000 light-years across. Often called an irregular galaxy, it actually has a central bar and a single spiral arm.
+        Bright in the southern sky, it has been seen since prehistory,
+        while its earliest written mention comes from the 964 CE "Book of Fixed Stars" by famed Persian astronomer Abd al-Rahman al-Sufi.
+      </p>
+      <p>
+        The Large Magellanic Cloud provides views of the entire lifecycle of stars, from stellar birth in the Tarantula Nebula, to stellar death as seen with supernova SN 1987A.
+      </p>
+      <p>
+        The Roman image shown here cuts across the bar of the LMC, revealing a sea of stars, gaseous nebulae, clusters, and stellar remnants.
+      </p>
+      <p>
+        This false color image is created from multiple filters on the Roman Space Telescope.
+      </p>
+      <ul>
+        <li>
+          Blue = F062
+        </li>
+        <li>
+          Cyan = F087 + F106
+        </li>
+        <li>
+          Green = F146 + F158
+        </li>
+        <li>
+          Orange = F184
+        </li>
+        <li>
+          Red =  F213
+        </li>
+      </ul>
+    ]]></Description>
+    <ImageSet BandPass="Visible"
+      BaseDegreesPerTile="2.0024911248169066"
+      BaseTileLevel="0"
+      BottomsUp="False"
+      CenterX="80.33782381596"
+      CenterY="-69.506665244502"
+      DataSetType="Sky"
+      ElevationModel="False"
+      FileType=".png"
+      Generic="False"
+      Name="Large Magellanic Cloud"
+      OffsetX="1.527779483655477e-05"
+      OffsetY="-1.527779483655477e-05"
+      Projection="Tan"
+      QuadTreeMap=""
+      Rotation="82.14281753744582"
+      Sparse="True"
+      StockSet="False"
+      TileLevels="8"
+      Url="https://data1.wwtassets.org/cosmicds-data/lmcbar/{1}/{3}/{3}_{2}.png"
+      WidthFactor="2">
+      <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/lmcbar/thumb.jpg</ThumbnailUrl>
+      <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert L. Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC), Rachel Akeson (Caltech/IPAC), Andrea Bellini (STScI)</Credits>
+      <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PM9JKER78TDVV13JWZ9ATC</CreditsUrl>
+    </ImageSet>
+  </Place>
+  <Place Angle="0"
+    AngularSize="0"
+    Constellation="ORI"
+    DataSetType="Sky"
+    Dec="-5.412629345135466"
+    Magnitude="0"
+    Name="Great Orion Nebula"
+    Opacity="100"
+    RA="5.590318862801603"
+    Rotation="0.5270000000000005"
+    Thumbnail="https://data1.wwtassets.org/cosmicds-data/orionnebula/thumb.jpg"
+    ZoomLevel="11.125135577747752">
+    <Description><![CDATA[
+      <p>
+        The Orion Nebula is a bright nebula located in the constellation of Orion and is visible to the naked eye.
+        It is one of the most studied and photographed objects in the night sky. Of all the places in the Milky Way where massive stars are forming, it is the nearest to the Sun, and is home to the Orion Nebula Cluster, which contains many young stars and protostars.
+        The Orion Nebula is about 1,300 light-years from Earth and has a diameter of about 25 light-years.
+      </p>
+      <p>
+        In this image, Roman can see star formation from the scale of single protostars to the scale of an entire cluster. Zooming in and panning around,
+        you can find dark disks around young stars, which are likely precursors of new planetary systems. You can also find deeply embedded protostars excavating their surroundings, and the bright stars that illuminate the nebula.
+        Roman's sensitivity to near-infrared light allows it to peer through the dust in much of the nebula to the stars and galaxies behind.
+      </p>
+      <p>
+        Roman will enable astronomers to study star formation in unprecedented detail and completeness. Not limited to the center of star-forming regions,
+        and looking deeper and redder than Hubble, astronomers will be able to find more complete samples of young stars. The ability to peer through the cluster's dust will enable new 3D maps of the cluster, its dense gas and surroundings.
+      </p>
+      <p>
+        This false color image is created from multiple filters on the Roman Space Telescope.
+      </p>
+      <ul>
+        <li>
+          Blue = F062
+        </li>
+        <li>
+          Green = F106
+        </li>
+        <li>
+          Red = F213
+        </li>
+        <li>
+          Luminosity = F146
+        </li>
+      </ul>
+    ]]></Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible"
+        BaseDegreesPerTile="2.0022197167034412"
+        BaseTileLevel="0"
+        BottomsUp="False"
+        CenterX="83.854711767127"
+        CenterY="-5.4165547980258"
+        DataSetType="Sky"
+        ElevationModel="False"
+        FileType=".png"
+        Generic="False"
+        Name="Great Orion Nebula"
+        Projection="Tan"
+        QuadTreeMap=""
+        Rotation="29.888635518427844"
+        Sparse="True"
+        StockSet="False"
+        TileLevels="8"
+        Url="https://data1.wwtassets.org/cosmicds-data/orionnebula/{1}/{3}/{3}_{2}.png"
+        WidthFactor="2">
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/orionnebula/thumb.jpg</ThumbnailUrl>
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert L. Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PTXZE1G93VD0VKC93WE705</CreditsUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place
+    Angle="0"
+    AngularSize="0"
+    Constellation="ORI"
+    DataSetType="Sky"
+    Dec="-5.4165547980258"
+    Magnitude="0"
+    Name="Great Orion Nebula (extra contrast)"
+    Opacity="100"
+    RA="5.590314117808466"
+    Rotation="0"
+    Thumbnail="https://data1.wwtassets.org/cosmicds-data/orionnebulacontrast/thumb.jpg"
+    ZoomLevel="18.02562335797939"
+  >
+    <Description>This version has extra contrast to bring out fainter structure. This image of the Orion Nebula from NASA’s Nancy Grace Roman Space Telescope is made up of eight fields of view stitched together. It showcases a busy hub of star and planet formation. While it would have taken previous telescopes up to a few weeks to image this area in similar optical and infrared resolution and depth, Roman did it in just 11 hours during an opening in the commissioning schedule.</Description>
+    <ForegroundImageSet>
+      <ImageSet
+        BandPass="IR"
+        BaseDegreesPerTile="2.0022197167034412"
+        BaseTileLevel="0"
+        BottomsUp="False"
+        CenterX="83.854711767127"
+        CenterY="-5.4165547980258"
+        DataSetType="Sky"
+        ElevationModel="False"
+        FileType=".png"
+        Generic="False"
+        Name="Great Orion Nebula (extra contrast)"
+        Projection="Tan"
+        QuadTreeMap=""
+        Rotation="29.888635518427844"
+        Sparse="True"
+        StockSet="False"
+        TileLevels="8"
+        Url="https://data1.wwtassets.org/cosmicds-data/orionnebulacontrast/{1}/{3}/{3}_{2}.png"
+        WidthFactor="2"
+        Xcxstatus="skip"
+      >
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert L. Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PTXZE1G93VD0VKC93WE705</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/orionnebulacontrast/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Name="Giant Lenticular Galaxy"
+    DataSetType="Sky"
+    RA="3.3782098835176093"
+    Dec="-37.20850639195233"
+    Constellation="FOR"
+    Classification="Galaxy"
+    Magnitude="0"
+    Distance="0"
+    AngularSize="0"
+    ZoomLevel="4.2943240728802605"
+    Rotation="-1.0010000000000026"
+    Angle="0"
+    Opacity="100"
+    Target="Undefined"
+    ViewTarget="0, 0, 0"
+    TargetReferenceFrame="" Thumbnail="https://data1.wwtassets.org/cosmicds-data/fornaxa/thumb.jpg">
+    <Description><![CDATA[
+      <p>
+        What is a lenticular galaxy, you might ask? It is a pancake-shaped galaxy with a central bulge, like a spiral galaxy, but without spiral arms that are forming new stars. This galaxy, NGC 1316, is a peculiar one: its smooth, round glow looks so much like an elliptical galaxy that astronomers still describe it both ways.
+      </p>
+      <p>
+        NGC 1316 lies about 60 million light-years away, on the outskirts of the Fornax cluster of galaxies. Its dark dust lanes, and the faint shells and loops of stars around it, are leftovers from collisions: NGC 1316 swallowed one or more gas-rich galaxies within the last few billion years.
+      </p>
+      <p>
+        Gas from those mergers may also have fed the black hole at the center of NGC 1316, which powers giant lobes seen in radio light, extending well beyond the size of the galaxy itself. Known as Fornax A, they are one of the brightest radio sources in the sky.
+      </p>
+      <p>
+        This false color image is created from multiple filters on the Roman Space Telescope.
+      </p>
+      <ul>
+        <li>
+          Blue = F062
+        </li>
+        <li>
+          Green = F158
+        </li>
+        <li>
+          Red = F213
+        </li>
+        <li>
+          Luminosity = F146
+        </li>
+      </ul>
+    ]]>    </Description>
+    <ImageSet BandPass="Visible"
+      BaseDegreesPerTile="1.001244654315546"
+      BaseTileLevel="0"
+      BottomsUp="False"
+      CenterX="50.681674558976"
+      CenterY="-37.247199598191"
+      DataSetType="Sky"
+      ElevationModel="False"
+      FileType=".png"
+      Generic="False"
+      Name="Giant Lenticular Galaxy"
+      OffsetX="1.5277780980156647e-05"
+      Projection="Tan"
+      QuadTreeMap=""
+      Rotation="-57.02596112803168"
+      Sparse="True"
+      StockSet="False"
+      TileLevels="7"
+      Url="https://data1.wwtassets.org/cosmicds-data/fornaxa/{1}/{3}/{3}_{2}.png"
+      WidthFactor="2">
+      <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/fornaxa/thumb.jpg</ThumbnailUrl>
+      <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert L. Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+      <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PPJS9E6ZSF1JZAN96VHMBM</CreditsUrl>
+    </ImageSet>
+  </Place>
+  <Place
+    Angle="0"
+    AngularSize="0"
+    Constellation="FOR"
+    DataSetType="Sky"
+    Dec="-37.247199598191"
+    Magnitude="0"
+    Name="Giant Lenticular Galaxy (extra contrast)"
+    Opacity="100"
+    RA="3.378778303931733"
+    Rotation="0"
+    Thumbnail="https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/thumb.jpg"
+    ZoomLevel="6.225854638336027"
+  >
+    <Description>This version has extra contrast to bring out fainter structure. This image from NASA’s Nancy Grace Roman Space Telescope showcases a galactic odd couple. Located about 65 million light-years away, the pair includes the textbook spiral galaxy NGC 1317 just right of center and the lenticular galaxy NGC 1316, better known as Fornax A, in the middle. The haze of stars and concentric shells surrounding Fornax A signals a complicated merger history. Since Fornax A has interesting features across the electromagnetic spectrum, from a surplus of exploding stars called type Ia supernovae to radio lobes from its central black hole, it’s an excellent target for different missions to study in a variety of wavelengths. Roman’s broad view helps offer context by capturing the galaxy’s cosmic ecosystem: Other telescopes would have to stitch together over a hundred images across more than a month of observations to cover what Roman captured in just 9 hours in a single frame with similar resolution.</Description>
+    <ForegroundImageSet>
+      <ImageSet
+        BandPass="IR"
+        BaseDegreesPerTile="1.001244654315546"
+        BaseTileLevel="0"
+        BottomsUp="False"
+        CenterX="50.681674558976"
+        CenterY="-37.247199598191"
+        DataSetType="Sky"
+        ElevationModel="False"
+        FileType=".png"
+        Generic="False"
+        Name="Giant Lenticular Galaxy (extra contrast)"
+        OffsetX="1.5277780980156647e-05"
+        Projection="Tan"
+        QuadTreeMap=""
+        Rotation="-57.02596112803168"
+        Sparse="True"
+        StockSet="False"
+        TileLevels="7"
+        Url="https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/{1}/{3}/{3}_{2}.png"
+        WidthFactor="2"
+        Xcxstatus="skip"
+      >
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert L. Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PPJS9E6ZSF1JZAN96VHMBM</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Name="Our Galactic Center"
+    DataSetType="Sky"
+    RA="17.80121190335984"
+    Dec="-29.00081105907181"
+    Constellation="SGR"
+    Classification="Galaxy"
+    Magnitude="0"
+    Distance="0"
+    AngularSize="0"
+    ZoomLevel="21.370631447188956"
+    Rotation="2.1040000000000014"
+    Angle="0"
+    Opacity="100"
+    Target="Undefined"
+    ViewTarget="0, 0, 0"
+    TargetReferenceFrame="" Thumbnail="https://data1.wwtassets.org/cosmicds-data/galacticcenter/thumb.jpg">
+    <Description><![CDATA[
+      <p>
+        Roman's giant mosaic of our Milky Way's "Galactic Center" combines 28 pointings of its Wide Field Instrument camera. The image contains 10 billion pixels — more than one pixel for every human on Earth! — and 300 million distinct stars.
+      </p>
+      <p>
+        Amidst these stars lies Sagittarius A*, the supermassive black hole at the heart of our galaxy. Roman will return over and over to this region to track how stars move around the black hole.
+      </p>
+      <p>
+        Fun fact: astronomers map the Milky Way using a grid, like latitude and longitude on Earth, whose zero point is meant to mark the center of the galaxy. But the black hole isn't exactly there! The grid was set in 1958, 16 years before Sagittarius A* was discovered, and its zero point misses the black hole by about one-seventh the width of the full Moon.
+      </p>
+      <p>
+        Roman's repeated observations of this part of the sky will also reveal planets around other stars. Some will be found when a planet passes in front of its star and slightly dims its light. Others will be found when a star and its planet pass in front of a more distant star, and their gravity briefly brightens it.
+      </p> 
+      <ul>
+        <li>
+          Blue = F062 + F106
+        </li>
+        <li>
+          Green = F158
+        </li>
+        <li>
+          Red = F184 + F213
+        </li>
+      </ul> 
+    ]]></Description>
+    <ImageSet BandPass="Visible" BaseDegreesPerTile="4.004977777778363" BaseTileLevel="0" BottomsUp="False" CenterX="269.012781144" CenterY="-28.4497401326" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Milky Way Galactic Center" OffsetX="-1.31589027777797" OffsetY="-1.280048611111298" Projection="Tan" QuadTreeMap="" Rotation="119.56351499999981" Sparse="True" StockSet="False" TileLevels="9" Url="https://data1.wwtassets.org/cosmicds-data/galacticcenter/{1}/{3}/{3}_{2}.png" WidthFactor="2">
+        <Description>{"shape": [107819, 97501, 3]}</Description>
+        <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/galacticcenter/thumb.jpg</ThumbnailUrl>
+        <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert L. Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+        <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PYYY8JHFNCGTSHXPYW0YYF</CreditsUrl>
+      </ImageSet>
+  </Place>
+</Folder>
