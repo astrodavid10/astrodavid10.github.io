@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Moon maps tiled for this app (roadmap M4+). Tiles: tools/tile_minirf.py, tile_tio2.py, tile_poles.py; close-ups (Projection Tan, see src/data/studies.ts): tools/tile_study.py. -->
+<Folder Browseable="True" Group="Explorer" Name="Moon Maps extra layers" Searchable="True">
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="180" BaseTileLevel="0" BottomsUp="False" CenterX="0" CenterY="0" DataSetType="Planet" DemUrl="https://cdn.worldwidetelescope.org/wwtweb/moontoastdem.aspx?Q={L},{X},{Y}" ElevationModel="True" FileType=".jpg" Generic="False" MeanRadius="1737400" Name="Moon LRO Mini-RF Circular Polarization Ratio 128ppd" Projection="Toast" QuadTreeMap="" ReferenceFrame="Moon" Rotation="0" Sparse="False" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/packages/2026/12_moon_minirf_cpr/{1}/{3}/{3}_{2}.jpg" WidthFactor="2">
+    <Credits>NASA/JHU-APL Mini-RF team (Cahill et al.), PDS Geosciences Node; gaps filled with LRO LROC WAC (NASA/GSFC/Arizona State University)</Credits>
+    <CreditsUrl>https://pds-geosciences.wustl.edu/missions/lro/mrf.htm</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/packages/2026/12_moon_minirf_cpr/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="180" BaseTileLevel="0" BottomsUp="False" CenterX="0" CenterY="0" DataSetType="Planet" DemUrl="https://cdn.worldwidetelescope.org/wwtweb/moontoastdem.aspx?Q={L},{X},{Y}" ElevationModel="True" FileType=".jpg" Generic="False" MeanRadius="1737400" Name="Moon LRO LROC WAC TiO2 Abundance 400m" Projection="Toast" QuadTreeMap="" ReferenceFrame="Moon" Rotation="0" Sparse="False" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/packages/2026/12_moon_wac_tio2/{1}/{3}/{3}_{2}.jpg" WidthFactor="2">
+    <Credits>NASA/GSFC/Arizona State University; Sato et al. (2017) Icarus 296, doi:10.1016/j.icarus.2017.06.013. Below 2 wt% and outside 70S-70N: LROC WAC mosaic</Credits>
+    <CreditsUrl>https://pds.mcp.nasa.gov/data/index.html#/data/store/img/lunar_reconnaissance_orbiter/pds4/lroc/lro-l-lroc-5-rdr/LROLRC_2001/DATA/SDP/WAC_TIO2/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/packages/2026/12_moon_wac_tio2/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="180" BaseTileLevel="0" BottomsUp="False" CenterX="0" CenterY="0" DataSetType="Planet" DemUrl="https://cdn.worldwidetelescope.org/wwtweb/moontoastdem.aspx?Q={L},{X},{Y}" ElevationModel="True" FileType=".jpg" Generic="False" MeanRadius="1737400" Name="Moon LOLA Polar Illumination and Permanent Shadow" Projection="Toast" QuadTreeMap="" ReferenceFrame="Moon" Rotation="0" Sparse="True" StockSet="False" TileLevels="9" Url="https://data1.wwtassets.org/packages/2026/12_moon_lola_polar_illumination/{1}/{3}/{3}_{2}.jpg" WidthFactor="2">
+    <Credits>NASA/GSFC LOLA team; Mazarico et al. (2011) Icarus 211, doi:10.1016/j.icarus.2010.10.030; NASA PGDA. Equatorward of 65 deg: LROC WAC mosaic</Credits>
+    <CreditsUrl>https://pgda.gsfc.nasa.gov/products/69</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/packages/2026/12_moon_lola_polar_illumination/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="1.0805936811660155" BaseTileLevel="0" BottomsUp="False" CenterX="183.59640805417473" CenterY="26.064130085879714" DataSetType="Planet" DemUrl="https://data1.wwtassets.org/planetary/moon/apollo15/DEM/{L}/{Y}/{Y}_{X}.dem" ElevationModel="True" FileType=".webp" Generic="False" MeanRadius="1737400" Name="Apollo 15 Hadley-Apennine (LROC NAC 50 cm)" OffsetX="-4.0547212848407455e-06" OffsetY="1.381677539780135e-05" Projection="Tan" QuadTreeMap="" Rotation="0" Sparse="True" StockSet="False" TileLevels="8" Url="https://data1.wwtassets.org/planetary/moon/apollo15/{1}/{3}/{3}_{2}.webp" WidthFactor="2">
+    <Credits>NASA/GSFC/Arizona State University (LROC NAC ortho and DTM); gaps show the global maps underneath</Credits>
+    <CreditsUrl>https://lroc.im-ldi.com/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/planetary/moon/apollo15/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="2.592625397793746" BaseTileLevel="0" BottomsUp="False" CenterX="210.71346301824985" CenterY="20.122835750664816" DataSetType="Planet" DemUrl="https://data1.wwtassets.org/planetary/moon/apollo17/DEM/{L}/{Y}/{Y}_{X}.dem" ElevationModel="True" FileType=".webp" Generic="False" MeanRadius="1737400" Name="Apollo 17 Taurus-Littrow (LROC NAC 60 cm)" OffsetX="-9.016506066217289e-07" OffsetY="0.0002550402521084294" Projection="Tan" QuadTreeMap="" Rotation="0" Sparse="True" StockSet="False" TileLevels="9" Url="https://data1.wwtassets.org/planetary/moon/apollo17/{1}/{3}/{3}_{2}.webp" WidthFactor="2">
+    <Credits>NASA/GSFC/Arizona State University (LROC NAC ortho and DTM); gaps show the global maps underneath</Credits>
+    <CreditsUrl>https://lroc.im-ldi.com/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/planetary/moon/apollo17/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="3.4565997374981774" BaseTileLevel="0" BottomsUp="False" CenterX="168.618047293895" CenterY="-43.38560817100963" DataSetType="Planet" DemUrl="https://data1.wwtassets.org/planetary/moon/tychocrater/DEM/{L}/{Y}/{Y}_{X}.dem" ElevationModel="True" FileType=".webp" Generic="False" MeanRadius="1737400" Name="Tycho central peak (LROC NAC 80 cm)" OffsetX="9.835764830601335e-06" OffsetY="-0.0006647061640294716" Projection="Tan" QuadTreeMap="" Rotation="0" Sparse="True" StockSet="False" TileLevels="9" Url="https://data1.wwtassets.org/planetary/moon/tychocrater/{1}/{3}/{3}_{2}.webp" WidthFactor="2">
+    <Credits>NASA/GSFC/Arizona State University (LROC NAC ortho and DTM); gaps show the global maps underneath</Credits>
+    <CreditsUrl>https://lroc.im-ldi.com/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/planetary/moon/tychocrater/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="1.945595134268311" BaseTileLevel="0" BottomsUp="False" CenterX="131.9796359164518" CenterY="23.696194181074347" DataSetType="Planet" DemUrl="https://data1.wwtassets.org/planetary/moon/aristarchuscrater/DEM/{L}/{Y}/{Y}_{X}.dem" ElevationModel="True" FileType=".webp" Generic="False" MeanRadius="1737400" Name="Aristarchus crater (LROC NAC 90 cm)" OffsetX="1.7656839029989158e-05" OffsetY="6.830318140005343e-05" Projection="Tan" QuadTreeMap="" Rotation="0" Sparse="True" StockSet="False" TileLevels="8" Url="https://data1.wwtassets.org/planetary/moon/aristarchuscrater/{1}/{3}/{3}_{2}.webp" WidthFactor="2">
+    <Credits>NASA/GSFC/Arizona State University (LROC NAC ortho and DTM); gaps show the global maps underneath</Credits>
+    <CreditsUrl>https://lroc.im-ldi.com/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/planetary/moon/aristarchuscrater/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="2.16117113701938" BaseTileLevel="0" BottomsUp="False" CenterX="161.41815561633115" CenterY="9.710998153577455" DataSetType="Planet" DemUrl="https://data1.wwtassets.org/planetary/moon/copernicuscrater/DEM/{L}/{Y}/{Y}_{X}.dem" ElevationModel="True" FileType=".webp" Generic="False" MeanRadius="1737400" Name="Copernicus crater east wall (LROC NAC 1 m)" OffsetX="2.4519656582455696e-05" OffsetY="3.4408238811511893e-06" Projection="Tan" QuadTreeMap="" Rotation="0" Sparse="True" StockSet="False" TileLevels="8" Url="https://data1.wwtassets.org/planetary/moon/copernicuscrater/{1}/{3}/{3}_{2}.webp" WidthFactor="2">
+    <Credits>NASA/GSFC/Arizona State University (LROC NAC ortho and DTM); gaps show the global maps underneath</Credits>
+    <CreditsUrl>https://lroc.im-ldi.com/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/planetary/moon/copernicuscrater/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet BandPass="Visible" BaseDegreesPerTile="2.160982545250084" BaseTileLevel="0" BottomsUp="False" CenterX="309.77807985278935" CenterY="-89.6699982119918" DataSetType="Planet" DemUrl="https://data1.wwtassets.org/planetary/moon/shackletoncrater/DEM/{L}/{Y}/{Y}_{X}.dem" ElevationModel="True" FileType=".webp" Generic="False" MeanRadius="1737400" Name="Shackleton crater (LROC NAC 1 m)" OffsetX="7.744904854556367e-06" OffsetY="-3.382268240126329e-05" Projection="Tan" QuadTreeMap="" Rotation="0" Sparse="True" StockSet="False" TileLevels="8" Url="https://data1.wwtassets.org/planetary/moon/shackletoncrater/{1}/{3}/{3}_{2}.webp" WidthFactor="2">
+    <Credits>NASA/GSFC/Arizona State University (LROC NAC south polar mosaic); NASA/GSFC LOLA (5 m south pole DEM, Barker et al. 2021); gaps show the global maps underneath</Credits>
+    <CreditsUrl>https://pgda.gsfc.nasa.gov/products/81</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/planetary/moon/shackletoncrater/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+</Folder>
