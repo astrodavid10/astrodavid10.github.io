@@ -570,4 +570,44 @@
         <CreditsUrl>https://www.stsci.edu/contents/media/images/01M8PYYY8JHFNCGTSHXPYW0YYF</CreditsUrl>
       </ImageSet>
   </Place>
+  <Place Angle="0" AngularSize="0" Constellation="AQR" DataSetType="Sky" Dec="-20.85543421204405" Magnitude="0" Name="Helix Nebula" Opacity="100" RA="22.4892648045706" Rotation="0" Thumbnail="https://data1.wwtassets.org/packages/2026/12_roman/helix/thumb.jpg" ZoomLevel="7.430133333333442">
+    <Description>The Helix Nebula, NGC 7293, is what a star like the Sun leaves behind. As it ran out of fuel it threw off its outer layers, and the small, hot core left in the middle, a white dwarf, makes the gas glow. The bright ring is nearly 3 light-years across. Zoom in on its inner edge to find thousands of comet-like knots of gas, their tails pointing away from the star. Colors run from visible light in blue to near-infrared in red.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="2.002488888888918" BaseTileLevel="0" BottomsUp="False" CenterX="337.42508175472" CenterY="-20.773062740418" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Helix Nebula" OffsetX="0.08046805555555672" OffsetY="-0.08239305555555676" Projection="Tan" QuadTreeMap="" Rotation="-0" Sparse="True" StockSet="False" TileLevels="8" Url="https://data1.wwtassets.org/packages/2026/12_roman/helix/L{1}X{2}Y{3}.png" WidthFactor="2">
+        <Credits>NASA, STScI (Roman Space Telescope public data, MAST)</Credits>
+        <CreditsUrl>https://archive.stsci.edu/</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/packages/2026/12_roman/helix/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="CVN" DataSetType="Sky" Dec="47.16879122100908" Magnitude="0" Name="Whirlpool Galaxy" Opacity="100" RA="13.502930783285885" Rotation="0" Thumbnail="https://data1.wwtassets.org/packages/2026/12_roman/whirlpool/thumb.jpg" ZoomLevel="9.66914666666649">
+    <Description>The Whirlpool Galaxy, M51, is a spiral galaxy passing close to a smaller one, NGC 5195, the yellowish glow at the end of one arm. The pull between them may be why the Whirlpool's arms stand out so clearly. Dark dust lines the arms, and new stars form along them. The faint haze around the pair is made of stars pulled loose. Blue is visible light, and green and red are near-infrared.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="1.0012444444444262" BaseTileLevel="0" BottomsUp="False" CenterX="202.4696" CenterY="47.1952" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Whirlpool Galaxy" OffsetX="-0.05055416666666574" OffsetY="-0.02638472222222174" Projection="Tan" QuadTreeMap="" Rotation="-0" Sparse="True" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/packages/2026/12_roman/whirlpool/L{1}X{2}Y{3}.png" WidthFactor="2">
+        <Credits>NASA, STScI (Roman Space Telescope public data, MAST)</Credits>
+        <CreditsUrl>https://archive.stsci.edu/</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/packages/2026/12_roman/whirlpool/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="DOR" DataSetType="Sky" Dec="-69.14216220520817" Magnitude="0" Name="Tarantula Nebula" Opacity="100" RA="5.646881728461779" Rotation="0" Thumbnail="https://data1.wwtassets.org/packages/2026/12_roman/tarantula/thumb.jpg" ZoomLevel="14.026558333333538">
+    <Description>The Tarantula Nebula, 30 Doradus, is the largest and brightest star-forming region in our Local Group of galaxies. It is in the Large Magellanic Cloud, a small neighbor of the Milky Way, and is home to some of the hottest, most massive stars known. Their light has hollowed out the space around the cluster at its center. Supernova 1987A, a star seen to explode in 1987, is in this picture too. Blue is visible light, much of it from glowing gas, and green and red are near-infrared.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="2.002488888888918" BaseTileLevel="0" BottomsUp="False" CenterX="85.474486261649" CenterY="-69.232378146393" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Tarantula Nebula" OffsetX="0.27461805555555957" OffsetY="0.0884736111111124" Projection="Tan" QuadTreeMap="" Rotation="-0" Sparse="True" StockSet="False" TileLevels="8" Url="https://data1.wwtassets.org/packages/2026/12_roman/tarantula/L{1}X{2}Y{3}.png" WidthFactor="2">
+        <Credits>NASA, STScI (Roman Space Telescope public data, MAST)</Credits>
+        <CreditsUrl>https://archive.stsci.edu/</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/packages/2026/12_roman/tarantula/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="HER" DataSetType="Sky" Dec="36.47253553411222" Magnitude="0" Name="Great Hercules Cluster" Opacity="100" RA="16.711817797562567" Rotation="0" Thumbnail="https://data1.wwtassets.org/packages/2026/12_roman/hercules/thumb.jpg" ZoomLevel="8.816426666666505">
+    <Description>The Great Hercules Cluster, M13, is a ball of hundreds of thousands of stars, held together by their own gravity. Edmond Halley, of comet fame, discovered it in 1714. Near the edge of the picture is a spiral galaxy, NGC 6207. It looks close to the cluster but is more than a thousand times farther away. Blue is visible light, and green and red are near-infrared.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="1.0012444444444262" BaseTileLevel="0" BottomsUp="False" CenterX="250.4235" CenterY="36.4613" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Great Hercules Cluster" OffsetX="-0.20406527777777406" OffsetY="0.011504166666666456" Projection="Tan" QuadTreeMap="" Rotation="-0" Sparse="True" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/packages/2026/12_roman/hercules/L{1}X{2}Y{3}.png" WidthFactor="2">
+        <Credits>NASA, STScI (Roman Space Telescope public data, MAST)</Credits>
+        <CreditsUrl>https://archive.stsci.edu/</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/packages/2026/12_roman/hercules/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
 </Folder>
